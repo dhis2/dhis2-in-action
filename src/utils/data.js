@@ -23,11 +23,18 @@ export const categories = [
     hasChart: true,
   },
   {
+    id: "eregistry",
+    group: "country-owned",
+    title: "> eRegistry, EHR & EMR",
+    legend: [{ code: "r", name: "Patient-level systems", color: "#1fc8b8" }],
+    hasChart: false,
+  },
+  {
     id: "disease",
     group: "country-owned",
     title: "> Disease Surveillance",
     legend: [
-      { code: "d", name: "National surveillance system", color: "#e34a33" },
+      { code: "d", name: "Surveillance systems", color: "#e34a33" },
     ],
     hasChart: false,
   },
@@ -113,7 +120,7 @@ export const categories = [
 
 export const categoryGroups = {
   explore: "Explore the map",
-  "country-owned": "Country-owned systems",
+  "country-owned": "Country systems",
   other: "NGO and other systems",
 };
 
